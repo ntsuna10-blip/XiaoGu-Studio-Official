@@ -1,0 +1,47 @@
+/** Japanese canvasShell text (Beta, not yet reviewed by a native speaker).
+ * Added for XiaoGu Studio; based on OpenDirector (Apache-2.0). */
+import type { MessageEntry, MessageKey } from "../../types.ts";
+
+export const canvasShell = {
+  "desktop.sidebar.saveFailed": "サイドバーの状態を保存できませんでした。再起動後に設定が戻ることがあります。",
+  "canvas.project.defaultNameIndexed": "無題のプロジェクト（{index}）",
+  "canvas.search.placeholder": "名前、プロンプト、テキストを検索",
+  "canvas.search.empty": "一致するノードはありません。別のキーワードや種類を試してください。",
+  "canvas.project.nameRequired": "プロジェクト名を入力してください。",
+  "canvas.project.editNameHint": "クリックしてプロジェクト名を編集",
+  "canvas.project.cleanup": "読み取れないプロジェクトを外す（{count}）",
+  "canvas.project.renameHint": "プロジェクトのフォルダー名も変更されます。開いている他のウィンドウでは開き直す必要があります。",
+  "canvas.project.cleanupTitle": "読み取れないプロジェクトを外す",
+  "canvas.project.cleanupDescription": "読み取れないプロジェクトを {count} 件一覧から外します。正常なプロジェクトには影響しません。開いているプロジェクトやツール作業を実行中のプロジェクトは残ります。",
+  "canvas.project.nameSeparator": "、",
+  "canvas.project.cleanupFailure": "{name}：{message}",
+  "canvas.project.cleanupRemoved": "{count} 件のプロジェクトを外しました。",
+  "canvas.project.cleanupNotice": "読み取れないプロジェクトを {count} 件外しました。",
+  "canvas.project.cleanupNone": "整理が必要な読み取れないプロジェクトはありません。",
+  "canvas.project.createHint": "ローカルのプロジェクトディレクトリー内に、同じ名前のフォルダーとして保存されます。",
+  "canvas.project.deleteDescription": "「{name}」をプロジェクト一覧から削除します。実行中の生成やツール作業がある場合は先に中止してください。",
+  "canvas.project.deleteRecycleNote": "プロジェクトのフォルダーはゴミ箱に移動され、後から復元できます。",
+  "canvas.project.deletePermanentNote": "この操作は元に戻せません。プロジェクトのファイルと素材は完全に削除されます。",
+  "canvas.selection.locked": "{label} · 先にノードのロックを解除してください",
+  "canvas.selection.unavailable": "{label} · 現在利用できません",
+  "canvas.selection.gridSize": "{rows} × {columns}",
+  "canvas.selection.gridSplitHint": "行数と列数を選んで画像を複数の画像に分割します。",
+  "canvas.selection.gridSizeLabel": "矢印キーでグリッド数を選択（最大7行×7列）",
+  "canvas.selection.gridSplitConfirm": {
+    one: "{count} 枚の画像に分割",
+    other: "{count} 枚の画像に分割",
+  },
+  "canvas.selection.presetHint": "利用できるプリセットは接続中のモデルサービスから取得されます",
+  "canvas.selection.structureReference": "構造参照と被写体の深度",
+  "canvas.selection.videoBlockout": "3Dブロックアウト",
+  "canvas.selection.extractAudioHint": "動画に含まれている音声を取り出します",
+  "canvas.selection.separateTrackHint": "ボーカル、背景音、その他の音声種類を選択します",
+  "canvas.selection.useAsMask": "「{title}」をマスクとして使用",
+  "canvas.pipeline.summary": "全 {total} ステップ · 生成済み {succeeded} · キャッシュ済み {cached} · 失敗 {failed}",
+  "canvas.textWindow.hint": "入力内容はリアルタイムでキャンバスノードに同期されます",
+  "canvas.textWindow.locked": "このノードはロック中のため閲覧のみ可能です",
+  "canvas.textWindow.count": {
+    one: "{count} 文字",
+    other: "{count} 文字",
+  },
+} satisfies Partial<Record<MessageKey, MessageEntry>>;

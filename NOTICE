@@ -1,0 +1,138 @@
+XiaoGu Studio
+Copyright (C) 2026 XiaoGu Studio contributors
+
+XiaoGu Studio is a modified version of OpenDirector v0.1.10, changed from
+December 2026 on. It is not affiliated with or endorsed by ThinkFlowLab or the
+OpenDirector contributors.
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with
+this program (LICENSE). If not, see <https://www.gnu.org/licenses/>.
+
+SPDX-License-Identifier: GPL-3.0-or-later AND Apache-2.0
+
+What each licence covers:
+
+  - From version 1.0.0, XiaoGu Studio as a whole, and the changes and new files
+    by the XiaoGu Studio contributors, are under GPL-3.0-or-later. A file line
+    such as "modified from OpenDirector (Apache-2.0)" or "based on OpenDirector
+    (Apache-2.0)" says where the file comes from. It does not put the XiaoGu
+    Studio changes in that file under Apache-2.0.
+  - The parts that come from OpenDirector stay under the Apache License,
+    Version 2.0 (LICENSES/Apache-2.0.txt), with their notices, printed below.
+  - plugins/deepseek-harness and
+    packages/core/src/opendirector/application/motion/motion_runtime stay under
+    Apache-2.0 as a whole, including any XiaoGu Studio changes.
+  - Third-party components keep their own licences. Model weights are not
+    included; their terms apply to those models, not to XiaoGu Studio.
+  - Versions 0.1.10-xiaogu.1 and 0.1.10-xiaogu.2 were released under Apache-2.0.
+    That does not change.
+
+LICENSE-EXCEPTIONS.md gives an additional permission for works you create.
+TRADEMARKS.md covers the name and logo, which are separate from the licence.
+
+The desktop installer also redistributes Electron and Chromium, a standalone
+CPython, Python packages, a bundled coding agent, and FFmpeg. Their licence texts
+are installed under resources/runtime/licenses, with LICENSE.electron.txt and
+LICENSES.chromium.html beside the application.
+
+The Windows installer includes a GPL version 3 build of FFmpeg, and the
+pillow-heif package, whose binary wheel includes x265 (GPL version 2 or later;
+version 3 is used here) with libheif and libde265 (LGPL version 3 or later).
+Their corresponding source is published beside the installer;
+see resources/runtime/licenses/SOURCE-OFFER.txt.
+
+yt-dlp 2026.11.23 (Unlicense)
+https://github.com/yt-dlp/yt-dlp/tree/2026.11.23
+https://github.com/yt-dlp/yt-dlp/tree/2026.11.23/yt_dlp/extractor
+Windows link import does not support ABEMA, Dailymotion (including embeds), Dangal Play, Loco, NFL and team video pages, Shahid, ICI TOU.TV, Videa/Videakid, Weverse and Wykop. The corresponding extractors are replaced with URL matchers that refuse extraction. Other site extractors are unchanged. You can still import authorized local files.
+Windows 版不支援從下列網站的連結匯入影片：ABEMA、Dailymotion（含嵌入影片）、Dangal Play、Loco、NFL 與球隊影音頁、Shahid、ICI TOU.TV、Videa／Videakid、Weverse、Wykop。對應模組保留網址辨識，明確拒絕擷取。其他網站的擷取器維持原樣，仍可匯入有權使用的本機檔案。
+XiaoGu Studio modified the Windows distribution of these modules:
+abematv, dailymotion, dangalplay, loco, nfl, shahid, toutv, videa, weverse, wykop.
+The Ximalaya helper and embedded URL matching are retained.
+Original licence / 授權原文
+resources/runtime/licenses/python/yt_dlp-2026.11.23/licenses/LICENSE
+
+This is free and unencumbered software released into the public domain.
+
+Anyone is free to copy, modify, publish, use, compile, sell, or
+distribute this software, either in source code form or as a compiled
+binary, for any purpose, commercial or non-commercial, and by any
+means.
+
+In jurisdictions that recognize copyright laws, the author or authors
+of this software dedicate any and all copyright interest in the
+software to the public domain. We make this dedication for the benefit
+of the public at large and to the detriment of our heirs and
+successors. We intend this dedication to be an overt act of
+relinquishment in perpetuity of all present and future rights to this
+software under copyright law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+For more information, please refer to <http://unlicense.org/>
+
+------------------------------------------------------------------------
+OpenDirector's own NOTICE, unchanged. "LICENSE" and "this product" in it mean
+OpenDirector and the Apache License, now in LICENSES/Apache-2.0.txt.
+------------------------------------------------------------------------
+
+OpenDirector
+Copyright (c) 2026 ThinkFlowLab and the OpenDirector contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party components distributed with this application:
+
+  mediabunny                MPL-2.0   https://github.com/Vanilagy/mediabunny
+  @mediabunny/aac-encoder   MPL-2.0   https://github.com/Vanilagy/mediabunny
+  @xyflow/react             MIT
+  react, react-dom          MIT
+  three                     MIT
+  Lobe Icons 1.102.0        MIT       https://github.com/lobehub/lobe-icons
+
+The MPL-2.0 components are consumed unmodified from npm; this repository does
+not vendor or patch them. Their corresponding source is available from the
+upstream projects above and from the exact versions pinned in package-lock.json.
+A copy of the MPL-2.0 text is available at https://mozilla.org/MPL/2.0/.
+
+Web distributions include THIRD_PARTY_LICENSES.txt with the license texts
+and attribution notices for bundled JavaScript dependencies and icons. Font licenses
+are shipped under fonts/. The standalone Three.js bundle also includes its
+license in assets/motion-templates/.
+
+The OpenDirector logo, header artwork and text badge implementation are
+contributed under Apache-2.0. The badges use plain letters to distinguish
+integrations when an image is unavailable.
+
+Selected SVGs with a final newline added from @lobehub/icons-static-svg 1.102.0 identify
+vLLM, MiniMax, DeepSeek, Qwen, Kimi, ByteDance, Zhipu and Kling.
+The agent runtime menu uses the pinned Lobe Icons package and the local
+JiuwenSwarm and Pi glyphs documented in apps/web/src/assets/harness-logos/.
+Copyright (c) 2023 LobeHub. See apps/web/src/assets/provider-logos/
+for the MIT license and source URLs, or THIRD_PARTY_LICENSES.txt in builds.
+Third-party names and marks belong to their respective owners. References
+identify compatible services and do not imply affiliation or endorsement.
+No third-party trademarks are licensed under this project's Apache license.
+
+The local model library includes Hugging Face publisher avatars from
+OpenMOSS-Team, BreezeBlue, Qwen, MiniMaxAI and m-a-p for identification.
+See apps/web/src/assets/huggingface/avatars.json for sources and digests.
+The MOSS integration shares the OpenMOSS-Team avatar. MiniMax H3 Lite
+uses the MiniMaxAI publisher avatar from Hugging Face.
+The HappyWan integration uses the Wan-AI publisher avatar from Hugging Face
+for identification.

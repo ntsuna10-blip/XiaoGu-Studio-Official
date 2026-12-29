@@ -1,0 +1,147 @@
+/* Added for XiaoGu Studio; based on OpenDirector (Apache-2.0). */
+/* XiaoGu Studio — Director Low-Friction Flow, Progressive Disclosure & A11y/Zoom
+ * Builds on ./xiaogu-tokens.css; zero duplicate tokens, rem-scaled for 100%–150% DPI zoom.
+ */
+
+.xg-director-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.75rem;
+  padding-block: 0.5rem;
+  padding-inline: 0.75rem;
+  background: var(--xg-bg-surface);
+  border-block-end: 1px solid var(--xg-border-subtle);
+}
+
+.xg-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.xg-autosave-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.75rem;
+  color: var(--xg-text-secondary);
+}
+
+.xg-creative-composer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  padding: 0.875rem;
+  background: var(--xg-bg-surface);
+  border: 1px solid var(--xg-border-subtle);
+  border-radius: 0.5rem;
+}
+
+.xg-creative-input {
+  width: 100%;
+  min-height: 4.5rem;
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.375rem;
+  background: var(--xg-bg-canvas);
+  border: 1px solid var(--xg-border-strong);
+  color: var(--xg-text-primary);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.xg-reuse-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.75rem;
+}
+
+.xg-reuse-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding-block: 0.25rem;
+  padding-inline: 0.5rem;
+  border-radius: 999px;
+  background: var(--xg-bg-elevated);
+  border: 1px solid var(--xg-border-subtle);
+  color: var(--xg-text-primary);
+  font-size: 0.75rem;
+}
+.xg-reuse-chip[aria-pressed="true"] {
+  border-color: var(--xg-accent);
+  background: var(--xg-accent-tint);
+  color: var(--xg-accent);
+}
+
+.xg-preflight-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  padding: 0.5rem 0.625rem;
+  border-radius: 0.375rem;
+  background: var(--xg-bg-canvas);
+  border: 1px solid var(--xg-border-subtle);
+  font-size: 0.75rem;
+}
+
+.xg-preflight-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding-block: 0.125rem;
+  padding-inline: 0.5rem;
+  border-radius: 0.25rem;
+}
+.xg-preflight-item[data-ok="true"] {
+  color: var(--xg-status-adopted-fg);
+  background: var(--xg-status-adopted-bg);
+}
+.xg-preflight-item[data-ok="false"] {
+  color: var(--xg-status-rejected-fg);
+  background: var(--xg-status-rejected-bg);
+  font-weight: 600;
+}
+
+/* Progressive disclosure: advanced model/VRAM/seed controls stay collapsed until needed */
+.xg-advanced-disclosure {
+  border-block-start: 1px solid var(--xg-border-subtle);
+  padding-block-start: 0.5rem;
+  font-size: 0.75rem;
+  color: var(--xg-text-secondary);
+}
+.xg-advanced-disclosure > summary {
+  cursor: pointer;
+  user-select: none;
+  font-weight: 600;
+  color: var(--xg-text-secondary);
+}
+.xg-advanced-disclosure[open] > summary {
+  color: var(--xg-text-primary);
+  margin-block-end: 0.5rem;
+}
+
+/* Keyboard shortcut hint badge */
+.xg-kbd {
+  display: inline-block;
+  padding-block: 0.0625rem;
+  padding-inline: 0.3125rem;
+  border-radius: 0.25rem;
+  border: 1px solid var(--xg-border-strong);
+  background: var(--xg-bg-canvas);
+  font-family: var(--xg-font-mono);
+  font-size: 0.6875rem;
+  color: var(--xg-text-secondary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xg-gate-step,
+  .xg-reuse-chip {
+    transition: none;
+  }
+}

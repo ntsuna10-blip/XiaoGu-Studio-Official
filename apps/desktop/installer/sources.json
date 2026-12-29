@@ -1,0 +1,622 @@
+{
+ "comment": "Sources that must accompany the Windows installer. FFmpeg entries are read from the pinned BtbN scripts for win64 gpl-shared 6.1; pillow-heif entries follow the LICENSES_bundled.txt of its wheel.",
+ "ffmpeg": {
+  "binaryUrl": "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2025-01-31-12-58/ffmpeg-n6.1.2-21-gac60bc2bb0-win64-gpl-shared-6.1.zip",
+  "binarySha256": "5d3974b72c7e0a1ce9d03da27da60195a7c9d51c74c2c1bf8103b143a2da3920",
+  "build": "n6.1.2-21-gac60bc2bb0",
+  "components": [
+   {
+    "name": "FFmpeg",
+    "type": "git",
+    "url": "https://github.com/FFmpeg/FFmpeg.git",
+    "ref": "ac60bc2bb0f66dfdbda51b4eef82ac6f8e8caef0"
+   },
+   {
+    "name": "BtbN-FFmpeg-Builds",
+    "type": "git",
+    "url": "https://github.com/BtbN/FFmpeg-Builds.git",
+    "ref": "e743edcfec2a776bd845c5c0c0a1e37a96cc7651"
+   },
+   {
+    "name": "mingw-std-threads",
+    "url": "https://github.com/meganz/mingw-std-threads.git",
+    "type": "git",
+    "ref": "c931bac289dd431f1dd30fc4a5d1a7be36668073"
+   },
+   {
+    "name": "mingw",
+    "url": "https://git.code.sf.net/p/mingw-w64/mingw-w64.git",
+    "type": "git",
+    "ref": "63f3f284635f4a1a09828acd2e6f6bea1eacb0e7"
+   },
+   {
+    "name": "libiconv",
+    "url": "https://git.savannah.gnu.org/git/libiconv.git",
+    "type": "git",
+    "ref": "bc17565f9a4caca27161609c526b776287a8270e"
+   },
+   {
+    "name": "libiconv-gnulib",
+    "url": "https://git.savannah.gnu.org/git/gnulib.git",
+    "type": "git",
+    "ref": "e9c1d94f58eaacee919bb2015da490b980a5eedf"
+   },
+   {
+    "name": "zlib",
+    "url": "https://github.com/madler/zlib.git",
+    "type": "git",
+    "ref": "ef24c4c7502169f016dcd2a26923dbaf3216748c"
+   },
+   {
+    "name": "fftw3",
+    "url": "https://github.com/FFTW/fftw3.git",
+    "type": "git",
+    "ref": "187045ea647ba19c55db5f503d11bd811ee6b56e"
+   },
+   {
+    "name": "freetype",
+    "url": "https://gitlab.freedesktop.org/freetype/freetype.git",
+    "type": "git",
+    "ref": "38272bf85341348eb0a5162ba4e1c95d370f9bce"
+   },
+   {
+    "name": "fribidi",
+    "url": "https://github.com/fribidi/fribidi.git",
+    "type": "git",
+    "ref": "cfc71cda065db859d8b4f1e3c6fe5da7ab02469a"
+   },
+   {
+    "name": "gmp",
+    "url": "https://github.com/BtbN/gmplib.git",
+    "type": "git",
+    "ref": "b1ba93cec1d8474f3c6909ea2ba2baf5c3a9aa85"
+   },
+   {
+    "name": "libogg",
+    "url": "https://github.com/xiph/ogg.git",
+    "type": "git",
+    "ref": "db5c7a49ce7ebda47b15b78471e78fb7f2483e22"
+   },
+   {
+    "name": "libxml2",
+    "url": "https://github.com/GNOME/libxml2.git",
+    "type": "git",
+    "ref": "71c37a565d3726440aa96d648db0426deb90157b",
+    "notice": [
+     "Copyright"
+    ]
+   },
+   {
+    "name": "openssl",
+    "url": "https://github.com/openssl/openssl.git",
+    "type": "git",
+    "ref": "openssl-3.2.3",
+    "submodules": true
+   },
+   {
+    "name": "xz",
+    "url": "https://github.com/tukaani-project/xz.git",
+    "type": "git",
+    "ref": "ea21c76aa2406ba06ac154fe57741734c04f260f"
+   },
+   {
+    "name": "fontconfig",
+    "url": "https://gitlab.freedesktop.org/fontconfig/fontconfig.git",
+    "type": "git",
+    "ref": "cfef47622357564d804b99dbde2993ee221fa4c2"
+   },
+   {
+    "name": "harfbuzz",
+    "url": "https://github.com/harfbuzz/harfbuzz.git",
+    "type": "git",
+    "ref": "b5a65e0f20c30a7f13b2f6619479a6d666e603e0"
+   },
+   {
+    "name": "libsamplerate",
+    "url": "https://github.com/libsndfile/libsamplerate.git",
+    "type": "git",
+    "ref": "4858fb016550d677de2356486bcceda5aed85a72"
+   },
+   {
+    "name": "libudfread",
+    "url": "https://code.videolan.org/videolan/libudfread.git",
+    "type": "git",
+    "ref": "b3e6936a23f8af30a0be63d88f4695bdc0ea26e1"
+   },
+   {
+    "name": "libvorbis",
+    "url": "https://github.com/xiph/vorbis.git",
+    "type": "git",
+    "ref": "84c023699cdf023a32fa4ded32019f194afcdad0"
+   },
+   {
+    "name": "opencl-headers",
+    "url": "https://github.com/KhronosGroup/OpenCL-Headers.git",
+    "type": "git",
+    "ref": "4ea6df132107e3b4b9407f903204b5522fdffcd6"
+   },
+   {
+    "name": "opencl-loader",
+    "url": "https://github.com/KhronosGroup/OpenCL-ICD-Loader.git",
+    "type": "git",
+    "ref": "92280246c8e30795f08362425510d6acfc5c3f0d"
+   },
+   {
+    "name": "vmaf",
+    "url": "https://github.com/Netflix/vmaf.git",
+    "type": "git",
+    "ref": "8cde19dcb0f96e11a3cfb17809f10ae23623bca7"
+   },
+   {
+    "name": "amf",
+    "url": "https://github.com/GPUOpen-LibrariesAndSDKs/AMF.git",
+    "type": "git",
+    "ref": "8f5a645e89380549368eec68935b151b238aa17b"
+   },
+   {
+    "name": "aom",
+    "url": "https://aomedia.googlesource.com/aom",
+    "type": "git",
+    "ref": "433be28b4f4f899f533991e2d2829dde0ab68406"
+   },
+   {
+    "name": "libpng",
+    "url": "https://github.com/glennrp/libpng.git",
+    "type": "git",
+    "ref": "c1cc0f3f4c3d4abd11ca68c59446a29ff6f95003"
+   },
+   {
+    "name": "libaribb24",
+    "url": "https://github.com/nkoriyama/aribb24.git",
+    "type": "git",
+    "ref": "5e9be272f96e00f15a2f3c5f8ba7e124862aec38"
+   },
+   {
+    "name": "avisynth",
+    "url": "https://github.com/AviSynth/AviSynthPlus.git",
+    "type": "git",
+    "ref": "173cae2caa260f7d7ec5fe772086e6f83a96f7f6",
+    "notice": [
+     "distrib/gpl.txt",
+     "avs_core/include/avisynth.h"
+    ]
+   },
+   {
+    "name": "chromaprint",
+    "url": "https://github.com/acoustid/chromaprint.git",
+    "type": "git",
+    "ref": "aa67c95b9e486884a6d3ee8b0c91207d8c2b0551"
+   },
+   {
+    "name": "dav1d",
+    "url": "https://code.videolan.org/videolan/dav1d.git",
+    "type": "git",
+    "ref": "cd5bfa124a8c3c4c41e033253a291c387aba0eb0"
+   },
+   {
+    "name": "davs2",
+    "url": "https://github.com/pkuvcl/davs2.git",
+    "type": "git",
+    "ref": "b41cf117452e2d73d827f02d3e30aa20f1c721ac"
+   },
+   {
+    "name": "ffnvcodec",
+    "url": "https://github.com/FFmpeg/nv-codec-headers.git",
+    "type": "git",
+    "ref": "22441b505d9d9afc1e3002290820909846c24bdc",
+    "notice": [
+     "include/ffnvcodec/nvEncodeAPI.h",
+     "include/ffnvcodec/dynlink_loader.h"
+    ]
+   },
+   {
+    "name": "frei0r",
+    "url": "https://github.com/dyne/frei0r.git",
+    "type": "git",
+    "ref": "9178c72e59112c40b6b45a54c03e47c245b80cdd"
+   },
+   {
+    "name": "gme",
+    "url": "https://github.com/libgme/game-music-emu.git",
+    "type": "git",
+    "ref": "8a2a331d6da17de14a4656a6e6c6db9d2cdc3362"
+   },
+   {
+    "name": "kvazaar",
+    "url": "https://github.com/ultravideo/kvazaar.git",
+    "type": "git",
+    "ref": "dd30dd2a7ad14e8702e1b5b12bd8e3b738373cec"
+   },
+   {
+    "name": "libaribcaption",
+    "url": "https://github.com/xqq/libaribcaption.git",
+    "type": "git",
+    "ref": "27cf3cab26084d636905335d92c375ecbc3633ea"
+   },
+   {
+    "name": "libass",
+    "url": "https://github.com/libass/libass.git",
+    "type": "git",
+    "ref": "4d6e9ef3077fb279cab051cc00b216c5f08efb34"
+   },
+   {
+    "name": "libbluray",
+    "url": "https://code.videolan.org/videolan/libbluray.git",
+    "type": "git",
+    "ref": "bb5bc108ec695889855f06df338958004ff289ef"
+   },
+   {
+    "name": "brotli",
+    "url": "https://github.com/google/brotli.git",
+    "type": "git",
+    "ref": "91d96d3d9353bcb47d5a6607859e51fb7e7a28f7"
+   },
+   {
+    "name": "lcms2",
+    "url": "https://github.com/mm2/Little-CMS.git",
+    "type": "git",
+    "ref": "91abcceaffb0d0921f208381ab2b60fee59de79c"
+   },
+   {
+    "name": "libjxl",
+    "url": "https://github.com/libjxl/libjxl.git",
+    "type": "git",
+    "ref": "7e1d4f1770579f230625f19a2918bf9562a3d864",
+    "submodules": [
+     "third_party/highway"
+    ]
+   },
+   {
+    "name": "libmp3lame",
+    "url": "https://svn.code.sf.net/p/lame/svn/trunk/lame",
+    "type": "svn",
+    "rev": "6531"
+   },
+   {
+    "name": "libopus",
+    "url": "https://github.com/xiph/opus.git",
+    "type": "git",
+    "ref": "7db26934e4156597cb0586bb4d2e44dccdde1a59"
+   },
+   {
+    "name": "mbedtls",
+    "url": "https://github.com/ARMmbed/mbedtls.git",
+    "type": "git",
+    "ref": "v3.6.2",
+    "submodules": true
+   },
+   {
+    "name": "librist",
+    "url": "https://code.videolan.org/rist/librist.git",
+    "type": "git",
+    "ref": "fdd3d0c82f069406e74889e408930d179281e1e6"
+   },
+   {
+    "name": "libssh",
+    "url": "https://gitlab.com/libssh/libssh-mirror.git",
+    "type": "git",
+    "ref": "49b0c859f92bb9474412933e450da26d0410fe08"
+   },
+   {
+    "name": "libtheora",
+    "url": "https://github.com/xiph/theora.git",
+    "type": "git",
+    "ref": "7180717276af1ebc7da15c83162d6c5d6203aabf"
+   },
+   {
+    "name": "libvpx",
+    "url": "https://chromium.googlesource.com/webm/libvpx",
+    "type": "git",
+    "ref": "8058a0b54991257a0e1a2fcf08d993a8b70c1d3a"
+   },
+   {
+    "name": "libwebp",
+    "url": "https://chromium.googlesource.com/webm/libwebp",
+    "type": "git",
+    "ref": "2af6c034ac871c967e04c8c9f8bf2dbc2e271b18"
+   },
+   {
+    "name": "libzmq",
+    "url": "https://github.com/zeromq/libzmq.git",
+    "type": "git",
+    "ref": "34f7fa22022bed9e0e390ed3580a1c83ac4a2834"
+   },
+   {
+    "name": "lv2",
+    "url": "https://github.com/lv2/lv2.git",
+    "type": "git",
+    "ref": "79c318c7efffeee46ed301d1fc4724ac90ff03a8"
+   },
+   {
+    "name": "serd",
+    "url": "https://github.com/drobilla/serd.git",
+    "type": "git",
+    "ref": "abe9a7896f1f6e6a5158c0a1d4a3f39e4538c248"
+   },
+   {
+    "name": "zix",
+    "url": "https://github.com/drobilla/zix.git",
+    "type": "git",
+    "ref": "8ab9795a4c0403a88cd01874caf5f58776ae24ca"
+   },
+   {
+    "name": "sord",
+    "url": "https://github.com/drobilla/sord.git",
+    "type": "git",
+    "ref": "e1671ccdda0b501e27dd5afdbe05bb31656409a3"
+   },
+   {
+    "name": "sratom",
+    "url": "https://github.com/lv2/sratom.git",
+    "type": "git",
+    "ref": "2647831aa62c4b0cef27cec0eec42c5fc3ef412b"
+   },
+   {
+    "name": "lilv",
+    "url": "https://github.com/lv2/lilv.git",
+    "type": "git",
+    "ref": "e1e0b34271d1b2c478509a5d6b37d15d774a7650"
+   },
+   {
+    "name": "onevpl",
+    "url": "https://github.com/intel/libvpl.git",
+    "type": "git",
+    "ref": "025d43d086a3e663184cb49febe86152bf05409f"
+   },
+   {
+    "name": "openal",
+    "url": "https://github.com/kcat/openal-soft.git",
+    "type": "git",
+    "ref": "6118ae73c241eb3a008bfe00d07dcb07d132dd2c"
+   },
+   {
+    "name": "opencore-amr",
+    "url": "https://git.code.sf.net/p/opencore-amr/code",
+    "type": "git",
+    "ref": "7dba8c32238418ce0b316a852b2224df586ca896"
+   },
+   {
+    "name": "openh264",
+    "url": "https://github.com/cisco/openh264.git",
+    "type": "git",
+    "ref": "423eb2c3e47009f4e631b5e413123a003fdff1ed"
+   },
+   {
+    "name": "openjpeg",
+    "url": "https://github.com/uclouvain/openjpeg.git",
+    "type": "git",
+    "ref": "eb25a5ec777ff6699f4bb1187740467dcfa64dd6"
+   },
+   {
+    "name": "openmpt",
+    "url": "https://source.openmpt.org/svn/openmpt/trunk/OpenMPT",
+    "type": "svn",
+    "rev": "22666"
+   },
+   {
+    "name": "rav1e",
+    "url": "https://github.com/xiph/rav1e.git",
+    "type": "git",
+    "ref": "62b4888672aa5c1c8084a8114f999c0699e08080",
+    "cargo": true
+   },
+   {
+    "name": "rubberband",
+    "url": "https://github.com/breakfastquay/rubberband.git",
+    "type": "git",
+    "ref": "a19a891b3619ecea00f5c402006fe95b9c4d8a7f"
+   },
+   {
+    "name": "sdl",
+    "url": "https://github.com/libsdl-org/SDL.git",
+    "type": "git",
+    "ref": "0efb7c78294b95d62bda35d4cd18945ee578b4d8"
+   },
+   {
+    "name": "snappy",
+    "url": "https://github.com/google/snappy.git",
+    "type": "git",
+    "ref": "32ded457c0b1fe78ceb8397632c416568d6714a0"
+   },
+   {
+    "name": "soxr",
+    "url": "https://git.code.sf.net/p/soxr/code",
+    "type": "git",
+    "ref": "945b592b70470e29f917f4de89b4281fbbd540c0"
+   },
+   {
+    "name": "srt",
+    "url": "https://github.com/Haivision/srt.git",
+    "type": "git",
+    "ref": "8a89a3abbf4d3a2f7869d535349a474607ea0214"
+   },
+   {
+    "name": "svtav1",
+    "url": "https://gitlab.com/AOMediaCodec/SVT-AV1.git",
+    "type": "git",
+    "ref": "39525fd6f1046f1d6400b291f5fb2a8c0ad054ad"
+   },
+   {
+    "name": "twolame",
+    "url": "https://github.com/njh/twolame.git",
+    "type": "git",
+    "ref": "90b694b6125dbe23a346bd5607a7fb63ad2785dc"
+   },
+   {
+    "name": "uavs3d",
+    "url": "https://github.com/uavs3/uavs3d.git",
+    "type": "git",
+    "ref": "1fd04917cff50fac72ae23e45f82ca6fd9130bd8"
+   },
+   {
+    "name": "libva",
+    "url": "https://github.com/intel/libva.git",
+    "type": "git",
+    "ref": "e4dc66b240d6d21e6546c9a21dbcfe455c8a6bff"
+   },
+   {
+    "name": "vidstab",
+    "url": "https://github.com/georgmartius/vid.stab.git",
+    "type": "git",
+    "ref": "8dff7ad3c10ac663745f2263037f6e42b993519c"
+   },
+   {
+    "name": "vulkan",
+    "url": "https://github.com/KhronosGroup/Vulkan-Headers.git",
+    "type": "git",
+    "ref": "v1.4.304"
+   },
+   {
+    "name": "shaderc",
+    "url": "https://github.com/google/shaderc.git",
+    "type": "git",
+    "ref": "690d259384193c90c01b52288e280b05a8481121",
+    "deps": true
+   },
+   {
+    "name": "spirv-cross",
+    "url": "https://github.com/KhronosGroup/SPIRV-Cross.git",
+    "type": "git",
+    "ref": "6173e24b31f09a0c3217103a130e74c4ddec14a6"
+   },
+   {
+    "name": "libplacebo",
+    "url": "https://code.videolan.org/videolan/libplacebo.git",
+    "type": "git",
+    "ref": "056b852018db04aa2ebc0982e27713afcea8106b",
+    "submodules": true
+   },
+   {
+    "name": "x264",
+    "url": "https://code.videolan.org/videolan/x264.git",
+    "type": "git",
+    "ref": "52f7694ddd35209cb95225e7acce91d8a30cb57d"
+   },
+   {
+    "name": "x265",
+    "url": "https://bitbucket.org/multicoreware/x265_git.git",
+    "type": "git",
+    "ref": "441e1e4614a187583a7f1bf3e1739366ff40df6c"
+   },
+   {
+    "name": "xavs2",
+    "url": "https://github.com/pkuvcl/xavs2.git",
+    "type": "git",
+    "ref": "eae1e8b9d12468059bdd7dee893508e470fa83d8"
+   },
+   {
+    "name": "xvid",
+    "url": "https://svn.xvid.org/trunk/xvidcore",
+    "type": "svn",
+    "rev": "2202"
+   },
+   {
+    "name": "zimg",
+    "url": "https://github.com/sekrit-twc/zimg.git",
+    "type": "git",
+    "ref": "034b7cf5339e576080e61fd53f566387687ff4d6",
+    "submodules": true,
+    "submoduleUrls": {
+     "graphengine": "https://github.com/sekrit-twc/graphengine.git"
+    }
+   },
+   {
+    "name": "zvbi",
+    "url": "https://github.com/zapping-vbi/zvbi",
+    "type": "git",
+    "ref": "7a76c67ac747c5f7ea0b9cd0a90b2e6688a305de"
+   }
+  ]
+ },
+ "pillowHeif": {
+  "version": "1.8.1",
+  "libraries": {
+   "libheif": "v1.23.6",
+   "libde265": "v1.1.3",
+   "x265": "4.3"
+  },
+  "components": [
+   {
+    "name": "pillow-heif",
+    "type": "git",
+    "url": "https://github.com/bigcat88/pillow_heif.git",
+    "ref": "0ed53791bef34eeda0182b7a26476f99445922de",
+    "tag": "v1.8.1"
+   },
+   {
+    "name": "libheif",
+    "type": "git",
+    "url": "https://github.com/strukturag/libheif.git",
+    "ref": "f81f28ac014b1c28dee483ac45b72c6b05bc421a",
+    "tag": "v1.23.6"
+   },
+   {
+    "name": "libde265",
+    "type": "git",
+    "url": "https://github.com/strukturag/libde265.git",
+    "ref": "ba62bf4cfb3242f3bf0a45617ff09e35236e4d82",
+    "tag": "v1.1.3"
+   },
+   {
+    "name": "x265-pillow-heif",
+    "type": "git",
+    "url": "https://github.com/Multicorewareinc/x265.git",
+    "ref": "e9b88125dc21393b3fd8d68e98083bdfb89778a8",
+    "tag": "4.3"
+   }
+  ],
+  "msys2Recipes": [
+   {
+    "name": "mingw-w64-x265",
+    "pkgver": "4.3-1",
+    "url": "https://github.com/msys2/MINGW-packages.git",
+    "ref": "6957a18a07490303709e2f3b30763f792b885776",
+    "pkgbuildSha256": "fe843669fb3a7bebf6ab0ede3a360e23226c42d727a5b52062469fe66411ce41",
+    "files": [
+     "mingw-w64-x265/PKGBUILD",
+     "mingw-w64-x265/0001-missing-include.patch"
+    ]
+   },
+   {
+    "name": "mingw-w64-libde265",
+    "pkgver": "1.1.3-1",
+    "url": "https://github.com/msys2/MINGW-packages.git",
+    "ref": "c32cb4bc3e7de5dfc31415748daabe79c469d5fb",
+    "pkgbuildSha256": "c6ce4da2f67ab13650fca6f7279b909557740912b385f9ad8c17dc120f8b047e",
+    "files": [
+     "mingw-w64-libde265/PKGBUILD"
+    ]
+   }
+  ]
+ },
+ "mediabunny": {
+  "coreVersion": "1.62.1",
+  "version": "1.65.0",
+  "wasmSha256": "4123d56ed650255a14535d8438680a78df67ae9324e4874a88becfb37bf18c66",
+  "embeddedWasmFfmpegRef": "60a2818f76dcd1fee3155b1791304af104a0fc1b",
+  "embeddedWasmLicense": "LGPL-2.1-or-later",
+  "embeddedWasmSourceStatus": "verified-provenance-match",
+  "components": [
+   {
+    "name": "mediabunny",
+    "type": "git",
+    "url": "https://github.com/Vanilagy/mediabunny.git",
+    "ref": "f630141a4ac2936d00af14bf8ff2c5bb62b66150",
+    "tag": "v1.62.1"
+   },
+   {
+    "name": "mediabunny-aac-encoder",
+    "type": "git",
+    "url": "https://github.com/Vanilagy/mediabunny.git",
+    "ref": "cd6612380c7e3f1261d74b9b550e6fc3b65a53bc",
+    "tag": "v1.65.0"
+   },
+   {
+    "name": "FFmpeg-aac-wasm",
+    "type": "git",
+    "url": "https://github.com/FFmpeg/FFmpeg.git",
+    "ref": "60a2818f76dcd1fee3155b1791304af104a0fc1b"
+   }
+  ]
+ }
+}

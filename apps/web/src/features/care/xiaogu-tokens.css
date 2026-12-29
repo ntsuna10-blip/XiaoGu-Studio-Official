@@ -1,0 +1,318 @@
+/* Added for XiaoGu Studio; based on OpenDirector (Apache-2.0). */
+/* XiaoGu Studio — Cinema-Grade Information-First Design Tokens
+ * Base: OpenDirector v0.1.10 (apps/web/src/styles/base.css, themes.css, editing-theme.css)
+ * Role: shared design tokens for the care panels.
+ *
+ * i18n / RTL / Brand Copy Boundary:
+ * - Logical CSS properties (inline-start / inline-end) are used throughout so
+ *   an RTL / Unicode / font-width / brand-copy layer plugs in without layout rewrites.
+ * - Do NOT hardcode brand slogans or cultural copy here; consume them through i18n keys.
+ */
+
+:root {
+  /* --- Typography (a locale may override --xg-font-ui / --xg-font-cjk per locale) --- */
+  --xg-font-ui: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --xg-font-mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+
+  /* --- Neutral Grading-Room Dark Palette (zero purple cast for accurate film screening) --- */
+  --xg-bg-canvas: #0f1013;
+  --xg-bg-surface: #17181d;
+  --xg-bg-elevated: #202229;
+  --xg-bg-monitor: #000000;
+  --xg-border-subtle: rgba(255, 255, 255, 0.09);
+  --xg-border-strong: rgba(255, 255, 255, 0.18);
+
+  --xg-text-primary: #eceef2;
+  --xg-text-secondary: #a4a8b3;
+  --xg-text-muted: #727784;
+
+  /* --- Director Accent (Warm Tungsten Amber — high legibility, neutral surround) --- */
+  --xg-accent: #d9a45b;
+  --xg-accent-hover: #e6b773;
+  --xg-accent-tint: rgba(217, 164, 91, 0.14);
+
+  /* --- Semantic Review & Gate Statuses (always paired with SVG icon + text label) --- */
+  --xg-status-adopted-fg: #4fd196;
+  --xg-status-adopted-bg: rgba(52, 179, 122, 0.16);
+  --xg-status-adopted-border: rgba(79, 209, 150, 0.45);
+
+  --xg-status-candidate-fg: #e6b773;
+  --xg-status-candidate-bg: rgba(217, 164, 91, 0.16);
+  --xg-status-candidate-border: rgba(230, 183, 115, 0.45);
+
+  --xg-status-approved-fg: #7cb4eb;
+  --xg-status-approved-bg: rgba(91, 155, 213, 0.16);
+  --xg-status-approved-border: rgba(124, 180, 235, 0.45);
+
+  --xg-status-rejected-fg: #f07d85;
+  --xg-status-rejected-bg: rgba(220, 91, 99, 0.18);
+  --xg-status-rejected-border: rgba(240, 125, 133, 0.50);
+
+  --xg-status-retired-fg: #8c909c;
+  --xg-status-retired-bg: rgba(140, 144, 156, 0.12);
+  --xg-status-retired-border: rgba(140, 144, 156, 0.30);
+
+  /* --- Real Engine Queue / Guard States --- */
+  --xg-engine-running-fg: #7cb4eb;
+  --xg-engine-sign-fg: #e6b773;
+  --xg-engine-yield-fg: #b89ce6;
+  --xg-engine-hold-fg: #f07d85;
+}
+
+/* Override base dark canvas & timeline without breaking light theme */
+:root:not([data-theme="light"]) {
+  font-family: var(--xg-font-ui);
+  color: var(--xg-text-primary);
+  background: var(--xg-bg-canvas);
+
+  /* --- Map onto OpenDirector v0.1.10 native tokens (non-destructive override) --- */
+  --settings-background: var(--xg-bg-surface);
+  --settings-surface: var(--xg-bg-elevated);
+  --settings-text: var(--xg-text-primary);
+  --settings-muted: var(--xg-text-secondary);
+  --settings-border: var(--xg-border-subtle);
+  --settings-input: var(--xg-bg-canvas);
+  --settings-positive: var(--xg-status-adopted-fg);
+  --settings-positive-background: var(--xg-status-adopted-bg);
+  --settings-warning: var(--xg-status-candidate-fg);
+  --settings-warning-background: var(--xg-status-candidate-bg);
+  --settings-negative: var(--xg-status-rejected-fg);
+  --settings-negative-background: var(--xg-status-rejected-bg);
+}
+
+/* Light theme: the same roles on light surfaces, so the panels stay readable. */
+:root[data-theme="light"] {
+  --xg-bg-canvas: #f3f4f6;
+  --xg-bg-surface: #ffffff;
+  --xg-bg-elevated: #eceef2;
+  --xg-border-subtle: rgba(0, 0, 0, 0.12);
+  --xg-border-strong: rgba(0, 0, 0, 0.26);
+  --xg-text-primary: #17181d;
+  --xg-text-secondary: #4b505c;
+  --xg-text-muted: #626875;
+  --xg-accent: #d9a45b;
+  --xg-accent-tint: rgba(150, 98, 24, 0.12);
+  --xg-status-adopted-fg: #146c43;
+  --xg-status-candidate-fg: #7a4b05;
+  --xg-status-approved-fg: #1f5c99;
+  --xg-status-rejected-fg: #a5232d;
+  --xg-status-retired-fg: #565b67;
+  --xg-engine-running-fg: #1f5c99;
+  --xg-engine-sign-fg: #7a4b05;
+  --xg-engine-yield-fg: #6441a5;
+  --xg-engine-hold-fg: #a5232d;
+}
+
+:root:not([data-theme="light"]) .cw-editing-theme,
+:root:not([data-theme="light"]) .cw-version-dialog .cw-domain-window-actions {
+  --cw-timeline-surface: var(--xg-bg-surface);
+  --cw-timeline-monitor: var(--xg-bg-monitor);
+  --cw-timeline-empty: #0a0b0d;
+  --cw-timeline-tracks: #14151a;
+  --cw-timeline-lane: #1b1c22;
+  --cw-timeline-grid: #2a2c34;
+  --cw-timeline-border: var(--xg-border-subtle);
+  --cw-timeline-control: var(--xg-bg-elevated);
+  --cw-timeline-text: var(--xg-text-primary);
+  --cw-timeline-muted: var(--xg-text-secondary);
+  --cw-timeline-accent: var(--xg-accent);
+  --cw-timeline-playhead: #f5c36c;
+  --cw-timeline-clip: #282c36;
+  --cw-timeline-clip-border: #4d5669;
+  --cw-timeline-clip-muted: #b6bdcc;
+  --cw-timeline-audio: #1e3533;
+  --cw-timeline-audio-border: #3d756d;
+  --cw-timeline-audio-text: #bde3dc;
+}
+
+/* Focus ring — neutral amber for accessibility */
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--xg-accent);
+  outline-offset: 2px;
+}
+
+/* --- 1. Director 5-Gate Progress Rail --- */
+.xg-gate-rail {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-block: 6px;
+  padding-inline: 12px;
+  background: var(--xg-bg-surface);
+  border-block-end: 1px solid var(--xg-border-subtle);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.xg-gate-step {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding-block: 4px;
+  padding-inline: 10px;
+  border-radius: 6px;
+  border: 1px solid var(--xg-border-subtle);
+  background: var(--xg-bg-elevated);
+  color: var(--xg-text-secondary);
+  font-size: 12px;
+  white-space: nowrap;
+  transition: border-color 120ms ease, color 120ms ease;
+}
+.xg-gate-step[data-state="passed"] {
+  color: var(--xg-status-adopted-fg);
+  background: var(--xg-status-adopted-bg);
+  border-color: var(--xg-status-adopted-border);
+}
+.xg-gate-step[data-state="active"] {
+  color: var(--xg-accent);
+  background: var(--xg-accent-tint);
+  border-color: var(--xg-accent);
+  font-weight: 600;
+}
+.xg-gate-step[data-state="blocked"] {
+  color: var(--xg-status-rejected-fg);
+  background: var(--xg-status-rejected-bg);
+  border-color: var(--xg-status-rejected-border);
+}
+
+/* --- 2. Semantic Badges (Review Lifecycle & Real Engine State) --- */
+.xg-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding-block: 2px;
+  padding-inline: 8px;
+  border-radius: 999px;
+  border: 1px solid var(--xg-border-subtle);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.xg-badge[data-tone="adopted"] {
+  color: var(--xg-status-adopted-fg);
+  background: var(--xg-status-adopted-bg);
+  border-color: var(--xg-status-adopted-border);
+}
+.xg-badge[data-tone="candidate"] {
+  color: var(--xg-status-candidate-fg);
+  background: var(--xg-status-candidate-bg);
+  border-color: var(--xg-status-candidate-border);
+}
+.xg-badge[data-tone="approved"] {
+  color: var(--xg-status-approved-fg);
+  background: var(--xg-status-approved-bg);
+  border-color: var(--xg-status-approved-border);
+}
+.xg-badge[data-tone="rejected"],
+.xg-badge[data-tone="hold"] {
+  color: var(--xg-status-rejected-fg);
+  background: var(--xg-status-rejected-bg);
+  border-color: var(--xg-status-rejected-border);
+}
+.xg-badge[data-tone="retired"] {
+  color: var(--xg-status-retired-fg);
+  background: var(--xg-status-retired-bg);
+  border-color: var(--xg-status-retired-border);
+}
+
+/* --- 3. Same-Frame 1x With-Audio A/B Screening Stage --- */
+.xg-ab-stage {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  background: var(--xg-bg-monitor);
+  border: 1px solid var(--xg-border-subtle);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.xg-ab-viewport {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  background: #000;
+  overflow: hidden;
+}
+.xg-ab-viewport video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.xg-ab-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  padding-block: 8px;
+  padding-inline: 12px;
+  background: var(--xg-bg-surface);
+  border-block-start: 1px solid var(--xg-border-subtle);
+  font-size: 12px;
+}
+.xg-ab-timecode {
+  font-family: var(--xg-font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--xg-text-primary);
+}
+.xg-ab-1x-lock {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding-block: 2px;
+  padding-inline: 6px;
+  border-radius: 4px;
+  background: var(--xg-accent-tint);
+  color: var(--xg-accent);
+  font-family: var(--xg-font-mono);
+  font-size: 11px;
+}
+
+/* --- 4. Owner WebAuthn Signing Drawer --- */
+.xg-sign-drawer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  background: var(--xg-bg-surface);
+  border-inline-start: 1px solid var(--xg-border-strong);
+}
+.xg-sign-digest {
+  font-family: var(--xg-font-mono);
+  font-size: 11px;
+  color: var(--xg-text-secondary);
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: var(--xg-bg-canvas);
+  border: 1px solid var(--xg-border-subtle);
+  word-break: break-all;
+}
+.xg-sign-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.xg-btn-primary {
+  padding-block: 6px;
+  padding-inline: 12px;
+  border-radius: 6px;
+  background: var(--xg-accent);
+  color: #14110b;
+  font-weight: 600;
+  font-size: 12px;
+}
+.xg-btn-primary:hover:not(:disabled) {
+  background: var(--xg-accent-hover);
+}
+.xg-btn-secondary {
+  padding-block: 6px;
+  padding-inline: 12px;
+  border-radius: 6px;
+  background: var(--xg-bg-elevated);
+  border: 1px solid var(--xg-border-strong);
+  color: var(--xg-text-primary);
+  font-size: 12px;
+}

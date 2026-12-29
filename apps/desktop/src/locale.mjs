@@ -1,0 +1,80 @@
+// XiaoGu Studio — modified from OpenDirector v0.1.10 (Apache-2.0).
+export const messages = {
+  'en-US': {
+    app: 'XiaoGu Studio', startup: 'XiaoGu Studio could not start', retry: 'Retry', quit: 'Quit', cancel: 'Cancel',
+    interrupted: 'The local service stopped. Restart XiaoGu Studio to reconnect. Existing remote jobs are not automatically cancelled.',
+    running: 'Agent, generation or export work is active, or its status could not be checked. Quitting interrupts local work. Remote jobs may continue and incur charges. Quit now?',
+    edit: 'Edit', view: 'View', undo: 'Undo', redo: 'Redo', cut: 'Cut', copy: 'Copy', paste: 'Paste', selectAll: 'Select all', fullscreen: 'Toggle fullscreen', devtools: 'Developer tools',
+    checkUpdates: 'Check for updates…',
+    menu: 'File', logs: 'Open diagnostics folder', data: 'Open data folder', command: 'Manage terminal command',
+    install: 'Install', repair: 'Repair', remove: 'Remove',
+    commandMissing: 'Install the XiaoGu Studio terminal command',
+    commandInstalled: 'The Desktop command is installed.',
+    commandOutdated: 'The Desktop command points to a previous installation.',
+    commandOccupied: 'The command path is already in use.',
+    commandDestination: 'Desktop command:',
+    commandOnPath: 'Command on PATH:',
+    commandTarget: 'Launcher target:',
+    commandNotOnPath: 'Not found',
+    commandPathUnknown: 'Could not check the shell PATH',
+    commandOtherOnPath: 'This command takes precedence. Use the Desktop command’s full path or change your PATH order.',
+    commandTry: 'Open a new terminal and run opendirector --help.',
+    commandUnixPath: 'Add ~/.local/bin to your shell PATH, then open a new terminal and run opendirector --help. For Bash or Zsh, add export PATH="$HOME/.local/bin:$PATH" to your shell configuration.',
+    commandWindowsPath: 'Add {directory} to Path in your user environment variables, then open a new terminal and run opendirector --help.',
+    commandChanged: 'The command entry changed. Open the guide again to check its current state.',
+    commandOperationFailed: 'Check that the Desktop launcher exists and that you can write to the command folder.',
+    commandRecovery: 'Could not restore the previous command. The original entry is saved in {directory}.',
+    failed: 'Operation failed', close: 'Close', save: 'Save file',
+  },
+  'zh-CN': {
+    app: 'XiaoGu Studio', startup: 'XiaoGu Studio 无法启动', retry: '重试', quit: '退出', cancel: '取消',
+    interrupted: '本地服务已停止，请重启 XiaoGu Studio 重新连接。已有远端任务不会自动取消。',
+    running: 'Agent、生成或导出任务仍在运行，或无法确认任务状态。退出会中断本地工作；远端任务可能继续运行并产生费用。是否退出？',
+    edit: '编辑', view: '视图', undo: '撤销', redo: '重做', cut: '剪切', copy: '复制', paste: '粘贴', selectAll: '全选', fullscreen: '切换全屏', devtools: '开发者工具',
+    checkUpdates: '检查更新…',
+    menu: '文件', logs: '打开诊断目录', data: '打开数据目录', command: '管理终端命令',
+    install: '安装', repair: '修复', remove: '移除',
+    commandMissing: '安装 XiaoGu Studio 终端命令',
+    commandInstalled: '桌面端命令已安装。',
+    commandOutdated: '桌面端命令指向先前的安装位置。',
+    commandOccupied: '命令路径已被占用。',
+    commandDestination: '桌面端命令：',
+    commandOnPath: 'PATH 中的命令：',
+    commandTarget: '启动器目标：',
+    commandNotOnPath: '未找到',
+    commandPathUnknown: '无法检查 Shell 的 PATH',
+    commandOtherOnPath: '此命令的优先级更高。可以用完整路径运行桌面端命令，或调整 PATH 顺序。',
+    commandTry: '打开新终端，运行 opendirector --help。',
+    commandUnixPath: '请将 ~/.local/bin 加入 Shell 的 PATH，然后打开新终端运行 opendirector --help。Bash 或 Zsh 用户可在 Shell 配置中加入 export PATH="$HOME/.local/bin:$PATH"。',
+    commandWindowsPath: '请在用户环境变量 Path 中添加 {directory}，然后打开新终端运行 opendirector --help。',
+    commandChanged: '命令入口已发生变化，请重新打开引导检查当前状态。',
+    commandOperationFailed: '请检查桌面端启动器是否存在，以及命令目录是否可写。',
+    commandRecovery: '无法恢复先前的命令入口，原入口保存在 {directory}。',
+    failed: '操作失败', close: '关闭', save: '保存文件',
+  },
+};
+messages['en-US'].workspaceMissing = 'Choose an approved workspace before opening XiaoGu Studio.';
+messages['zh-CN'].workspaceMissing = '请先准备经本人同意的工作区。';
+messages['en-US'].about = 'About XiaoGu Studio';
+messages['zh-CN'].about = '关于小咕制片';
+messages['zh-CN'].app = '小咕制片';
+messages['zh-TW'] = {
+  ...messages['en-US'],
+  workspaceMissing: '請先準備本人同意的工作區，再開啟小咕製片。', app: '小咕製片', about: '關於小咕製片', startup: '小咕製片無法啟動', retry: '重試', quit: '結束', cancel: '取消',
+  interrupted: '本機服務已停止，請重新啟動小咕製片。遠端工作不會自動取消。',
+  running: '工作還在進行或狀態不明。結束後本機工作會中斷，遠端工作可能繼續執行並產生費用。確定要結束嗎？',
+  edit: '編輯', view: '檢視', undo: '復原', redo: '重做', cut: '剪下', copy: '複製', paste: '貼上', selectAll: '全選',
+  fullscreen: '切換全螢幕', devtools: '開發人員工具', checkUpdates: '檢查更新…', menu: '檔案', logs: '開啟診斷資料夾', data: '開啟工作區',
+  command: '管理終端機指令', install: '安裝', repair: '修復', remove: '移除', commandMissing: '安裝命令列工具',
+  commandInstalled: '命令列工具已安裝。', commandOutdated: '指令指向舊的安裝位置。', commandOccupied: '這個指令路徑已被使用。',
+  commandDestination: '桌面指令路徑', commandOnPath: 'PATH 內的指令', commandTarget: '啟動目標', commandNotOnPath: '找不到指令',
+  commandPathUnknown: '無法檢查 PATH', commandOtherOnPath: '目前會優先使用另一個指令。請輸入完整路徑。',
+  commandTry: '請在新的終端機執行 opendirector --help。',
+  commandUnixPath: '請將 ~/.local/bin 加入 Shell 的 PATH，再開啟新的終端機執行 opendirector --help。使用 Bash 或 Zsh 可在設定檔中加入 export PATH="$HOME/.local/bin:$PATH"。',
+  commandWindowsPath: '請將 {directory} 加入使用者環境變數 Path，再開啟新的終端機。',
+  commandChanged: '指令已變動，請重新開啟以檢查。', commandOperationFailed: '請確認啟動程式與資料夾的寫入權限。',
+  commandRecovery: '無法復原，原指令已保存在 {directory}。', failed: '操作失敗', close: '關閉', save: '儲存檔案',
+};
+messages.ja = { ...messages['en-US'], about: 'XiaoGu Studio について', menu: 'ファイル', edit: '編集', view: '表示', quit: '終了', cancel: 'キャンセル', save: '保存', data: 'ワークスペースを開く', close: '閉じる' };
+messages.ko = { ...messages['en-US'], about: 'XiaoGu Studio 정보', menu: '파일', edit: '편집', view: '보기', quit: '종료', cancel: '취소', save: '저장', data: '작업 공간 열기', close: '닫기' };
+export const localeFor = value => typeof value === 'string' && Object.hasOwn(messages, value.trim()) ? value.trim() : 'en-US';

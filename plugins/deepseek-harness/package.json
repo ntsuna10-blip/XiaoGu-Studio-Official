@@ -1,0 +1,69 @@
+{
+  "name": "dsh-opendirector",
+  "version": "0.2.5",
+  "description": "让 DSH 把剧本拆成分镜、生成视频，再到 OpenDirector 换角色、剪片。支持可灵、Seedance 和本地模型。 Storyboard and generate clips with DSH, then swap characters and edit in OpenDirector with cloud or local models.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThinkFlowLab/OpenDirector.git",
+    "directory": "plugins/deepseek-harness"
+  },
+  "bugs": {
+    "url": "https://github.com/ThinkFlowLab/OpenDirector/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.png",
+    "icon-64.png",
+    "runtime.js",
+    "operations.js",
+    "install.py",
+    "download-sources.toml",
+    "local-runtime.js",
+    "projects.js",
+    "desktop-upgrade.js",
+    "desktop-launch.js",
+    "windows-upgrade.js",
+    "runtime-tools.js",
+    "updates.js",
+    "README.en.md",
+    "sources.js"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "dsh": ">=0.2.0",
+    "node": "^24.22.3 || >=26.13.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ]
+    }
+  },
+  "dependencies": {
+    "smol-toml": "1.9.1"
+  },
+  "bundleDependencies": [
+    "smol-toml"
+  ]
+}

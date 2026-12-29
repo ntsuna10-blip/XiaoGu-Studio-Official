@@ -1,0 +1,95 @@
+/* Added for XiaoGu Studio; based on OpenDirector (Apache-2.0). */
+/* XiaoGu Studio — User Sovereignty, Scoped Stop/Resume & Storage/Sync Truth UI
+ * Consumes ./xiaogu-tokens.css; rem-scaled & logical properties for i18n/RTL.
+ */
+
+.xg-sov-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0.875rem;
+  background: var(--xg-bg-surface);
+  border: 1px solid var(--xg-border-strong);
+  border-radius: 0.5rem;
+  color: var(--xg-text-primary);
+}
+
+.xg-sov-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.75rem;
+  padding-block: 0.5rem;
+  border-block-end: 1px solid var(--xg-border-subtle);
+}
+.xg-sov-row:last-child {
+  border-block-end: 0;
+  padding-block-end: 0;
+}
+
+.xg-sov-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.5rem;
+}
+
+.xg-sov-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.375rem;
+  background: var(--xg-bg-elevated);
+  border: 1px solid var(--xg-border-subtle);
+  font-size: 0.75rem;
+}
+
+.xg-sov-path {
+  font-family: var(--xg-font-mono);
+  font-size: 0.6875rem;
+  color: var(--xg-text-secondary);
+  word-break: break-all;
+}
+
+.xg-sov-danger {
+  padding-block: 0.375rem;
+  padding-inline: 0.75rem;
+  border-radius: 0.375rem;
+  background: var(--xg-status-rejected-bg);
+  border: 1px solid var(--xg-status-rejected-border);
+  color: var(--xg-status-rejected-fg);
+  font-weight: 600;
+  font-size: 0.75rem;
+}
+
+.xg-sov-warning-note {
+  padding: 0.5rem 0.625rem;
+  border-radius: 0.375rem;
+  background: var(--xg-status-candidate-bg);
+  border: 1px solid var(--xg-status-candidate-border);
+  color: var(--xg-status-candidate-fg);
+  font-size: 0.75rem;
+}
+
+.xg-confirm-backdrop {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.72);
+  z-index: 900;
+}
+
+.xg-confirm-dialog {
+  width: min(32rem, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background: var(--xg-bg-surface);
+  border: 1px solid var(--xg-status-rejected-border);
+  color: var(--xg-text-primary);
+}

@@ -1,0 +1,108 @@
+/* Added for XiaoGu Studio; based on OpenDirector (Apache-2.0). */
+/* XiaoGu Studio — Unified One-Click Safe Repair UI
+ * Consumes tokens from ./xiaogu-tokens.css (logical properties for i18n/RTL).
+ * Strictly reflects backend truth: never hides unknowns, never bypasses owner guards.
+ */
+
+.xg-repair-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  background: var(--xg-bg-surface);
+  border: 1px solid var(--xg-border-strong);
+  border-radius: 8px;
+  color: var(--xg-text-primary);
+}
+
+.xg-repair-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-block-end: 8px;
+  border-block-end: 1px solid var(--xg-border-subtle);
+}
+
+.xg-repair-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.xg-repair-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: var(--xg-bg-elevated);
+  border: 1px solid var(--xg-border-subtle);
+  border-inline-start-width: 3px;
+}
+
+.xg-repair-card[data-kind="known_safe_reversible"] {
+  border-inline-start-color: var(--xg-accent);
+}
+.xg-repair-card[data-kind="blocked_human_or_guard"] {
+  border-inline-start-color: var(--xg-status-approved-fg);
+}
+.xg-repair-card[data-kind="unknown_unverified"] {
+  border-inline-start-color: var(--xg-status-rejected-fg);
+}
+
+.xg-repair-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 10px;
+}
+
+.xg-repair-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  font-family: var(--xg-font-mono);
+  font-size: 11px;
+  color: var(--xg-text-secondary);
+}
+
+.xg-repair-rollback {
+  padding: 6px 8px;
+  border-radius: 4px;
+  background: var(--xg-bg-canvas);
+  border: 1px solid var(--xg-border-subtle);
+  font-size: 11px;
+  color: var(--xg-text-secondary);
+}
+
+.xg-repair-result {
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  border: 1px solid var(--xg-border-subtle);
+}
+.xg-repair-result[data-outcome="verified_fixed"] {
+  background: var(--xg-status-adopted-bg);
+  border-color: var(--xg-status-adopted-border);
+  color: var(--xg-status-adopted-fg);
+}
+.xg-repair-result[data-outcome="failed"],
+.xg-repair-result[data-outcome="blocked"] {
+  background: var(--xg-status-rejected-bg);
+  border-color: var(--xg-status-rejected-border);
+  color: var(--xg-status-rejected-fg);
+}
+.xg-repair-result[data-outcome="no_change"] {
+  background: var(--xg-status-retired-bg);
+  border-color: var(--xg-status-retired-border);
+  color: var(--xg-text-secondary);
+}
+
+.xg-repair-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}

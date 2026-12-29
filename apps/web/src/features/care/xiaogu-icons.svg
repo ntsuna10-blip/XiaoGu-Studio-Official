@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <!-- XiaoGu Studio Functional SVG Sprite (20x20, 1.6px stroke, currentColor) -->
+
+  <!-- 5 Director Approval Gates -->
+  <symbol id="xg-gate-1-script" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 3h7l3 3v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/>
+    <path d="M12 3v3h3M7 10h6M7 13h4"/>
+  </symbol>
+
+  <symbol id="xg-gate-2-inputs" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2.5" y="4" width="15" height="12" rx="1.8"/>
+    <path d="M6.5 4v12M13.5 4v12M2.5 8h4M13.5 8h4M2.5 12h4M13.5 12h4"/>
+  </symbol>
+
+  <symbol id="xg-gate-3-motion" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2.5" y="4.5" width="15" height="11" rx="1.8"/>
+    <polygon points="8.5,7.5 13.5,10 8.5,12.5" fill="currentColor" stroke="none"/>
+  </symbol>
+
+  <symbol id="xg-gate-4-screening" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 10.5v-1a7 7 0 0 1 14 0v1"/>
+    <rect x="2.5" y="10.5" width="3" height="5" rx="1.2"/>
+    <rect x="14.5" y="10.5" width="3" height="5" rx="1.2"/>
+  </symbol>
+
+  <symbol id="xg-gate-5-adopt" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="10" r="7.5"/>
+    <path d="M6.8 10.2l2.2 2.2 4.4-4.6"/>
+  </symbol>
+
+  <!-- Review & Real Engine States -->
+  <symbol id="xg-status-adopted" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4.5 10.5l3.5 3.5 7.5-8"/>
+  </symbol>
+
+  <symbol id="xg-status-candidate" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="10" r="6.5"/>
+    <path d="M10 6.8v3.6l2.4 1.6"/>
+  </symbol>
+
+  <symbol id="xg-status-rejected" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="10" r="7"/>
+    <path d="M7.2 7.2l5.6 5.6M12.8 7.2l-5.6 5.6"/>
+  </symbol>
+
+  <symbol id="xg-status-signing" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="9" width="12" height="8" rx="1.8"/>
+    <path d="M7 9V6.5a3 3 0 0 1 6 0V9"/>
+    <circle cx="10" cy="13" r="1" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="xg-status-running" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 3a7 7 0 1 1-6.5 4.4"/>
+    <path d="M3.5 3.5v4h4"/>
+  </symbol>
+
+  <symbol id="xg-status-game-yield" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2.5" y="6.5" width="15" height="8" rx="4"/>
+    <path d="M6.5 9v3M5 10.5h3"/>
+    <circle cx="13.5" cy="9.5" r="0.8" fill="currentColor"/>
+    <circle cx="15" cy="11" r="0.8" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="xg-status-unknown-hold" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 3.2L17.5 16H2.5L10 3.2z"/>
+    <path d="M10 8v3.8M10 14.2h.01"/>
+  </symbol>
+
+  <!-- Screening & Timeline Actions -->
+  <symbol id="xg-ab-compare" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2.5" y="4" width="15" height="12" rx="1.6"/>
+    <path d="M10 2.5v15"/>
+  </symbol>
+
+  <symbol id="xg-audio-1x" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.5 8h3l4-3.5v11l-4-3.5h-3z"/>
+    <path d="M13.5 7.5a3.5 3.5 0 0 1 0 5M15.8 5.5a6.2 6.2 0 0 1 0 9"/>
+  </symbol>
+
+  <symbol id="xg-track-dialogue" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 5.5h12a1.5 1.5 0 0 1 1.5 1.5v6A1.5 1.5 0 0 1 16 14.5H9l-3.5 2.5v-2.5H4A1.5 1.5 0 0 1 2.5 13V7A1.5 1.5 0 0 1 4 5.5z"/>
+  </symbol>
+
+  <symbol id="xg-master-conform" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="3.5" width="14" height="13" rx="1.8"/>
+    <path d="M3 7.5h14M7 3.5l2 4M11 3.5l2 4"/>
+  </symbol>
+</svg>
